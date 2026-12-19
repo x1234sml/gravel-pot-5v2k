@@ -1,0 +1,33 @@
+{
+  "case_id": "g04-selftest-001",
+  "status": "success",
+  "outputs": [
+    {
+      "id": "en",
+      "path": "g04_demo_en.png",
+      "language": "en",
+      "canvas": [
+        1500,
+        1000
+      ],
+      "source": "g04_demo_source.png"
+    },
+    {
+      "id": "bilingual",
+      "path": "g04_demo_bilingual.png",
+      "language": "bilingual",
+      "canvas": [
+        1500,
+        1000
+      ],
+      "source": "g04_demo_source.png"
+    }
+  ],
+  "label_checks": "label_checks.json",
+  "label_check_file": "label_checks.json",
+  "summary": "Self-authored offline toolkit fixture: exact deterministic text overlay, two requested language versions, protected pixels outside target boxes.",
+  "limitations": [
+    "Self-authored fixture only; no official hidden case or benchmark score was used.",
+    "Deterministic Pillow rendering only; this self-test does not call an image-generation model and cannot establish visual beauty automatically."
+  ]
+}

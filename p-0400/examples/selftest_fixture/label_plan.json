@@ -1,0 +1,462 @@
+{
+  "schema_version": "g04-label-plan/v1",
+  "case_id": "g04-selftest-001",
+  "target_language": "English-only and Chinese-English bilingual outputs, as explicitly requested by the self-authored case.",
+  "authority": "Self-authored offline fixture; not official.",
+  "outputs": [
+    {
+      "output_id": "en",
+      "source_image": "/input/g04_demo_source.png",
+      "out_file": "/app/output/g04_demo_en.png",
+      "language": "en",
+      "regions": [
+        {
+          "id": "L1",
+          "source_text": "Photosysthesis response in Chlorella",
+          "expected": "Photosynthesis response in Chlorella",
+          "expected_en": "Photosynthesis response in Chlorella",
+          "expected_zh": "小球藻的光合作用响应",
+          "bbox": [
+            150,
+            55,
+            1350,
+            155
+          ],
+          "lines": [
+            {
+              "text": "Photosynthesis response in Chlorella"
+            }
+          ],
+          "font_size": 38,
+          "erase": true,
+          "background": "#eef2f7",
+          "padding": 5,
+          "color": "#0f172a",
+          "align": "center",
+          "line_spacing": 1.16,
+          "status": "verified"
+        },
+        {
+          "id": "L2",
+          "source_text": "Chlorophyll concentraton (mg/L)",
+          "expected": "Chlorophyll concentration (mg/L)",
+          "expected_en": "Chlorophyll concentration (mg/L)",
+          "expected_zh": "叶绿素浓度 (mg/L)",
+          "bbox": [
+            100,
+            292,
+            438,
+            432
+          ],
+          "lines": [
+            {
+              "text": "Chlorophyll"
+            },
+            {
+              "text": "concentration (mg/L)"
+            }
+          ],
+          "font_size": 30,
+          "erase": true,
+          "background": "#ffffff",
+          "padding": 5,
+          "color": "#0f172a",
+          "align": "center",
+          "line_spacing": 1.16,
+          "status": "verified"
+        },
+        {
+          "id": "L3",
+          "source_text": "CO2 uptake (umol m-2 s-1)",
+          "expected": "CO₂ uptake rate (µmol m⁻² s⁻¹)",
+          "expected_en": "CO₂ uptake rate (µmol m⁻² s⁻¹)",
+          "expected_zh": "CO₂吸收速率 (µmol m⁻² s⁻¹)",
+          "bbox": [
+            100,
+            498,
+            438,
+            640
+          ],
+          "lines": [
+            {
+              "text": "CO₂ uptake rate"
+            },
+            {
+              "text": "(µmol m⁻² s⁻¹)"
+            }
+          ],
+          "font_size": 30,
+          "erase": true,
+          "background": "#ffffff",
+          "padding": 5,
+          "color": "#0f172a",
+          "align": "center",
+          "line_spacing": 1.16,
+          "status": "verified"
+        },
+        {
+          "id": "L4",
+          "source_text": "Temprature (C)",
+          "expected": "Temperature (°C)",
+          "expected_en": "Temperature (°C)",
+          "expected_zh": "温度 (°C)",
+          "bbox": [
+            590,
+            292,
+            922,
+            432
+          ],
+          "lines": [
+            {
+              "text": "Temperature (°C)"
+            }
+          ],
+          "font_size": 30,
+          "erase": true,
+          "background": "#ffffff",
+          "padding": 5,
+          "color": "#0f172a",
+          "align": "center",
+          "line_spacing": 1.16,
+          "status": "verified"
+        },
+        {
+          "id": "L5",
+          "source_text": "Yield (mol/mol)",
+          "expected": "Quantum yield (mol mol⁻¹)",
+          "expected_en": "Quantum yield (mol mol⁻¹)",
+          "expected_zh": "量子产率 (mol mol⁻¹)",
+          "bbox": [
+            590,
+            498,
+            922,
+            640
+          ],
+          "lines": [
+            {
+              "text": "Quantum yield"
+            },
+            {
+              "text": "(mol mol⁻¹)"
+            }
+          ],
+          "font_size": 30,
+          "erase": true,
+          "background": "#ffffff",
+          "padding": 5,
+          "color": "#0f172a",
+          "align": "center",
+          "line_spacing": 1.16,
+          "status": "verified"
+        },
+        {
+          "id": "L6",
+          "source_text": "Dissolved oxigen (mg/L)",
+          "expected": "Dissolved oxygen (mg/L)",
+          "expected_en": "Dissolved oxygen (mg/L)",
+          "expected_zh": "溶解氧 (mg/L)",
+          "bbox": [
+            1080,
+            292,
+            1410,
+            432
+          ],
+          "lines": [
+            {
+              "text": "Dissolved oxygen"
+            },
+            {
+              "text": "(mg/L)"
+            }
+          ],
+          "font_size": 30,
+          "erase": true,
+          "background": "#ffffff",
+          "padding": 5,
+          "color": "#0f172a",
+          "align": "center",
+          "line_spacing": 1.16,
+          "status": "verified"
+        },
+        {
+          "id": "L7",
+          "source_text": "Normalized signal (a.u.)",
+          "expected": "Normalized fluorescence signal (a.u.)",
+          "expected_en": "Normalized fluorescence signal (a.u.)",
+          "expected_zh": "归一化荧光信号 (a.u.)",
+          "bbox": [
+            1080,
+            498,
+            1410,
+            640
+          ],
+          "lines": [
+            {
+              "text": "Normalized fluorescence"
+            },
+            {
+              "text": "signal (a.u.)"
+            }
+          ],
+          "font_size": 30,
+          "erase": true,
+          "background": "#ffffff",
+          "padding": 5,
+          "color": "#0f172a",
+          "align": "center",
+          "line_spacing": 1.16,
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "output_id": "bilingual",
+      "source_image": "/input/g04_demo_source.png",
+      "out_file": "/app/output/g04_demo_bilingual.png",
+      "language": "bilingual",
+      "regions": [
+        {
+          "id": "L1",
+          "source_text": "Photosysthesis response in Chlorella",
+          "expected": "小球藻的光合作用响应\nPhotosynthesis response in Chlorella",
+          "expected_en": "Photosynthesis response in Chlorella",
+          "expected_zh": "小球藻的光合作用响应",
+          "bbox": [
+            150,
+            55,
+            1350,
+            155
+          ],
+          "lines": [
+            {
+              "text": "小球藻的光合作用响应"
+            },
+            {
+              "text": "Photosynthesis response in Chlorella",
+              "scale": 0.76
+            }
+          ],
+          "font_size": 38,
+          "erase": true,
+          "background": "#eef2f7",
+          "padding": 5,
+          "color": "#0f172a",
+          "align": "center",
+          "line_spacing": 1.16,
+          "status": "verified"
+        },
+        {
+          "id": "L2",
+          "source_text": "Chlorophyll concentraton (mg/L)",
+          "expected": "叶绿素浓度 (mg/L)\nChlorophyll concentration (mg/L)",
+          "expected_en": "Chlorophyll concentration (mg/L)",
+          "expected_zh": "叶绿素浓度 (mg/L)",
+          "bbox": [
+            100,
+            292,
+            438,
+            432
+          ],
+          "lines": [
+            {
+              "text": "叶绿素浓度 (mg/L)"
+            },
+            {
+              "text": "Chlorophyll concentration",
+              "scale": 0.82
+            },
+            {
+              "text": "(mg/L)",
+              "scale": 0.82
+            }
+          ],
+          "font_size": 28,
+          "erase": true,
+          "background": "#ffffff",
+          "padding": 5,
+          "color": "#0f172a",
+          "align": "center",
+          "line_spacing": 1.16,
+          "status": "verified"
+        },
+        {
+          "id": "L3",
+          "source_text": "CO2 uptake (umol m-2 s-1)",
+          "expected": "CO₂吸收速率 (µmol m⁻² s⁻¹)\nCO₂ uptake rate (µmol m⁻² s⁻¹)",
+          "expected_en": "CO₂ uptake rate (µmol m⁻² s⁻¹)",
+          "expected_zh": "CO₂吸收速率 (µmol m⁻² s⁻¹)",
+          "bbox": [
+            100,
+            498,
+            438,
+            640
+          ],
+          "lines": [
+            {
+              "text": "CO₂吸收速率"
+            },
+            {
+              "text": "(µmol m⁻² s⁻¹)"
+            },
+            {
+              "text": "CO₂ uptake rate (µmol m⁻² s⁻¹)",
+              "scale": 0.8
+            }
+          ],
+          "font_size": 28,
+          "erase": true,
+          "background": "#ffffff",
+          "padding": 5,
+          "color": "#0f172a",
+          "align": "center",
+          "line_spacing": 1.16,
+          "status": "verified"
+        },
+        {
+          "id": "L4",
+          "source_text": "Temprature (C)",
+          "expected": "温度 (°C)\nTemperature (°C)",
+          "expected_en": "Temperature (°C)",
+          "expected_zh": "温度 (°C)",
+          "bbox": [
+            590,
+            292,
+            922,
+            432
+          ],
+          "lines": [
+            {
+              "text": "温度 (°C)"
+            },
+            {
+              "text": "Temperature (°C)",
+              "scale": 0.82
+            }
+          ],
+          "font_size": 28,
+          "erase": true,
+          "background": "#ffffff",
+          "padding": 5,
+          "color": "#0f172a",
+          "align": "center",
+          "line_spacing": 1.16,
+          "status": "verified"
+        },
+        {
+          "id": "L5",
+          "source_text": "Yield (mol/mol)",
+          "expected": "量子产率 (mol mol⁻¹)\nQuantum yield (mol mol⁻¹)",
+          "expected_en": "Quantum yield (mol mol⁻¹)",
+          "expected_zh": "量子产率 (mol mol⁻¹)",
+          "bbox": [
+            590,
+            498,
+            922,
+            640
+          ],
+          "lines": [
+            {
+              "text": "量子产率 (mol mol⁻¹)"
+            },
+            {
+              "text": "Quantum yield",
+              "scale": 0.82
+            },
+            {
+              "text": "(mol mol⁻¹)",
+              "scale": 0.82
+            }
+          ],
+          "font_size": 28,
+          "erase": true,
+          "background": "#ffffff",
+          "padding": 5,
+          "color": "#0f172a",
+          "align": "center",
+          "line_spacing": 1.16,
+          "status": "verified"
+        },
+        {
+          "id": "L6",
+          "source_text": "Dissolved oxigen (mg/L)",
+          "expected": "溶解氧 (mg/L)\nDissolved oxygen (mg/L)",
+          "expected_en": "Dissolved oxygen (mg/L)",
+          "expected_zh": "溶解氧 (mg/L)",
+          "bbox": [
+            1080,
+            292,
+            1410,
+            432
+          ],
+          "lines": [
+            {
+              "text": "溶解氧 (mg/L)"
+            },
+            {
+              "text": "Dissolved oxygen",
+              "scale": 0.82
+            },
+            {
+              "text": "(mg/L)",
+              "scale": 0.82
+            }
+          ],
+          "font_size": 28,
+          "erase": true,
+          "background": "#ffffff",
+          "padding": 5,
+          "color": "#0f172a",
+          "align": "center",
+          "line_spacing": 1.16,
+          "status": "verified"
+        },
+        {
+          "id": "L7",
+          "source_text": "Normalized signal (a.u.)",
+          "expected": "归一化荧光信号 (a.u.)\nNormalized fluorescence signal (a.u.)",
+          "expected_en": "Normalized fluorescence signal (a.u.)",
+          "expected_zh": "归一化荧光信号 (a.u.)",
+          "bbox": [
+            1080,
+            498,
+            1410,
+            640
+          ],
+          "lines": [
+            {
+              "text": "归一化荧光信号 (a.u.)"
+            },
+            {
+              "text": "Normalized fluorescence",
+              "scale": 0.82
+            },
+            {
+              "text": "signal (a.u.)",
+              "scale": 0.82
+            }
+          ],
+          "font_size": 28,
+          "erase": true,
+          "background": "#ffffff",
+          "padding": 5,
+          "color": "#0f172a",
+          "align": "center",
+          "line_spacing": 1.16,
+          "status": "verified"
+        }
+      ]
+    }
+  ],
+  "protected": [
+    {
+      "id": "P1",
+      "description": "Panel fills/frames, card outlines, arrows, headers, footer legend, canvas size and all non-target pixels."
+    }
+  ],
+  "assumptions": [
+    "The Unicode glyphs shown in expected strings are the supplied scientific notation."
+  ],
+  "limitations": [
+    "Self-authored fixture only; PIL rendering is deterministic and is not an image-generation model."
+  ]
+}

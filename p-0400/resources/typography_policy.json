@@ -1,0 +1,84 @@
+{
+  "schema_version": "g04-typography-policy/v1",
+  "authority": "Defaults only. Exact texts, languages, fonts and output paths in actual /input/case.json and task.md override this file.",
+  "text_fidelity": {
+    "copy_given_characters_exactly": true,
+    "allow_silent_spelling_or_unit_normalization": false,
+    "allow_model_authored_translation": false,
+    "allow_deleting_scientific_qualifiers": false,
+    "normalize_only": ["line-break placement in layout", "Whitespace at wrap boundaries when verified semantically neutral"]
+  },
+  "language_policy": {
+    "authority": "explicit output contract / task requirement only",
+    "prompt_language_may_select_output_language": false,
+    "allowed_modes": ["zh", "en", "bilingual", "per-output contract values"],
+    "forbid_unrequested_final_versions": true,
+    "bilingual_expected_join": "newline between exact zh and exact en strings"
+  },
+  "layout_defaults": {
+    "bbox_padding_px": 5,
+    "title_requested_px_on_1500_canvas": 36,
+    "label_requested_px_on_1500_canvas": 28,
+    "min_font_scale_before_error": 0.55,
+    "recommended_min_font_scale_without_explicit_reason": 0.75,
+    "line_spacing": 1.16,
+    "bilingual_secondary_scale": 0.82,
+    "bilingual_secondary_scale_range": [0.8, 0.88],
+    "align": "center",
+    "text_color": "#0f172a",
+    "card_background": "#ffffff",
+    "canvas_background": "#eef2f7"
+  },
+  "font_fallback_order": {
+    "cjk_text": [
+      "G04_FONT_CJK environment variable",
+      "contract-provided font_path",
+      "Windows Microsoft YaHei / DengXian / SimHei / Noto Sans SC",
+      "Linux Noto Sans CJK / WQY / PingFang",
+      "DejaVu Sans for uncovered Greek/scientific glyphs"
+    ],
+    "latin_greek_scientific_text": [
+      "G04_FONT_REGULAR or G04_FONT_BOLD environment variable",
+      "contract-provided font_path",
+      "DejaVu Sans (Matplotlib bundled or system)",
+      "Arial / Segoe UI / Liberation Sans",
+      "CJK fallback only if needed"
+    ],
+    "missing_glyph_action": "per-character cmap fallback when fontTools is installed; otherwise inspect and report; never delete the symbol"
+  },
+  "break_protection": {
+    "keep_number_with_unit": true,
+    "keep_chemical_formula_whole": true,
+    "keep_sign_and_charge_whole": true,
+    "forbidden_line_start_characters": "，。、；：？！）】》」』”’.,;:!?%)]}›»",
+    "forbidden_line_end_characters": "（【《「『“‘([{‹«",
+    "max_visual_width_units_model": {
+      "wide_fullwidth": 2,
+      "combining": 0,
+      "other": 1
+    }
+  },
+  "protected_defaults": [
+    "canvas size, crop and aspect ratio",
+    "non-target labels, titles and captions",
+    "panel fills, borders, frames and rounded corners",
+    "axes, ticks, tick values, scales and units not targeted",
+    "data points, bars, curves, error bars and markers",
+    "arrows, arrowheads, inhibition bars, leader lines and direction/topology",
+    "legend swatches, ordering and non-target legend geometry",
+    "semantic color mappings and relative positions"
+  ],
+  "output_defaults": {
+    "figure_statuses": ["verified", "uncertain", "failed"],
+    "result_statuses": ["success", "partial", "failed"],
+    "label_checks_filename": "label_checks.json",
+    "result_filename": "result.json",
+    "check_id_format": "{output_id}:{region_id}",
+    "never_claim_unperformed_tool_calls_or_ocr": true
+  },
+  "audit_defaults": {
+    "max_outside_box_changed_fraction_warning": 0.02,
+    "pixel_difference_space": "RGB channel max absolute difference, 0..255",
+    "audit_is_not_ocr_or_aesthetic_judgement": true
+  }
+}

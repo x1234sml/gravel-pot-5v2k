@@ -1,0 +1,27 @@
+{
+  "case_id": "g04-selftest-001",
+  "title": "SELF-AUTHORED offline toolkit fixture; not an official case",
+  "source_image": "g04_demo_source.png",
+  "target_language": {
+    "mode": [
+      "en",
+      "bilingual (zh + en)"
+    ]
+  },
+  "output_contract": {
+    "required_outputs": [
+      "g04_demo_en.png",
+      "g04_demo_bilingual.png",
+      "label_checks.json"
+    ],
+    "result_json": {
+      "required": [
+        "case_id",
+        "status",
+        "outputs",
+        "label_checks",
+        "summary"
+      ]
+    }
+  }
+}

@@ -1,0 +1,187 @@
+{
+  "case_id": "g04-selftest-001",
+  "checks": [
+    {
+      "id": "en:L1",
+      "output_id": "en",
+      "expected": "Photosynthesis response in Chlorella",
+      "actual": "Photosynthesis response in Chlorella",
+      "status": "verified",
+      "evidence": "render_en.json and visual inspection",
+      "outside_target_boxes_changed_pixels": 0,
+      "canvas": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "id": "en:L2",
+      "output_id": "en",
+      "expected": "Chlorophyll concentration (mg/L)",
+      "actual": "Chlorophyll\nconcentration (mg/L)",
+      "status": "verified",
+      "evidence": "render_en.json and visual inspection",
+      "outside_target_boxes_changed_pixels": 0,
+      "canvas": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "id": "en:L3",
+      "output_id": "en",
+      "expected": "CO₂ uptake rate (µmol m⁻² s⁻¹)",
+      "actual": "CO₂ uptake rate\n(µmol m⁻² s⁻¹)",
+      "status": "verified",
+      "evidence": "render_en.json and visual inspection",
+      "outside_target_boxes_changed_pixels": 0,
+      "canvas": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "id": "en:L4",
+      "output_id": "en",
+      "expected": "Temperature (°C)",
+      "actual": "Temperature (°C)",
+      "status": "verified",
+      "evidence": "render_en.json and visual inspection",
+      "outside_target_boxes_changed_pixels": 0,
+      "canvas": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "id": "en:L5",
+      "output_id": "en",
+      "expected": "Quantum yield (mol mol⁻¹)",
+      "actual": "Quantum yield\n(mol mol⁻¹)",
+      "status": "verified",
+      "evidence": "render_en.json and visual inspection",
+      "outside_target_boxes_changed_pixels": 0,
+      "canvas": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "id": "en:L6",
+      "output_id": "en",
+      "expected": "Dissolved oxygen (mg/L)",
+      "actual": "Dissolved oxygen\n(mg/L)",
+      "status": "verified",
+      "evidence": "render_en.json and visual inspection",
+      "outside_target_boxes_changed_pixels": 0,
+      "canvas": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "id": "en:L7",
+      "output_id": "en",
+      "expected": "Normalized fluorescence signal (a.u.)",
+      "actual": "Normalized fluorescence\nsignal (a.u.)",
+      "status": "verified",
+      "evidence": "render_en.json and visual inspection",
+      "outside_target_boxes_changed_pixels": 0,
+      "canvas": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "id": "bilingual:L1",
+      "output_id": "bilingual",
+      "expected": "小球藻的光合作用响应\nPhotosynthesis response in Chlorella",
+      "actual": "小球藻的光合作用响应\nPhotosynthesis response in Chlorella",
+      "status": "verified",
+      "evidence": "render_bilingual.json and visual inspection",
+      "outside_target_boxes_changed_pixels": 0,
+      "canvas": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "id": "bilingual:L2",
+      "output_id": "bilingual",
+      "expected": "叶绿素浓度 (mg/L)\nChlorophyll concentration (mg/L)",
+      "actual": "叶绿素浓度 (mg/L)\nChlorophyll concentration\n(mg/L)",
+      "status": "verified",
+      "evidence": "render_bilingual.json and visual inspection",
+      "outside_target_boxes_changed_pixels": 0,
+      "canvas": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "id": "bilingual:L3",
+      "output_id": "bilingual",
+      "expected": "CO₂吸收速率 (µmol m⁻² s⁻¹)\nCO₂ uptake rate (µmol m⁻² s⁻¹)",
+      "actual": "CO₂吸收速率\n(µmol m⁻² s⁻¹)\nCO₂ uptake rate (µmol m⁻² s⁻¹)",
+      "status": "verified",
+      "evidence": "render_bilingual.json and visual inspection",
+      "outside_target_boxes_changed_pixels": 0,
+      "canvas": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "id": "bilingual:L4",
+      "output_id": "bilingual",
+      "expected": "温度 (°C)\nTemperature (°C)",
+      "actual": "温度 (°C)\nTemperature (°C)",
+      "status": "verified",
+      "evidence": "render_bilingual.json and visual inspection",
+      "outside_target_boxes_changed_pixels": 0,
+      "canvas": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "id": "bilingual:L5",
+      "output_id": "bilingual",
+      "expected": "量子产率 (mol mol⁻¹)\nQuantum yield (mol mol⁻¹)",
+      "actual": "量子产率 (mol mol⁻¹)\nQuantum yield\n(mol mol⁻¹)",
+      "status": "verified",
+      "evidence": "render_bilingual.json and visual inspection",
+      "outside_target_boxes_changed_pixels": 0,
+      "canvas": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "id": "bilingual:L6",
+      "output_id": "bilingual",
+      "expected": "溶解氧 (mg/L)\nDissolved oxygen (mg/L)",
+      "actual": "溶解氧 (mg/L)\nDissolved oxygen\n(mg/L)",
+      "status": "verified",
+      "evidence": "render_bilingual.json and visual inspection",
+      "outside_target_boxes_changed_pixels": 0,
+      "canvas": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "id": "bilingual:L7",
+      "output_id": "bilingual",
+      "expected": "归一化荧光信号 (a.u.)\nNormalized fluorescence signal (a.u.)",
+      "actual": "归一化荧光信号 (a.u.)\nNormalized fluorescence\nsignal (a.u.)",
+      "status": "verified",
+      "evidence": "render_bilingual.json and visual inspection",
+      "outside_target_boxes_changed_pixels": 0,
+      "canvas": [
+        1500,
+        1000
+      ]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+# Core intake/wrap/contract audit: Python standard library only.
+# Raster rendering and pixel diagnostics:
+Pillow>=10
+# Optional: precise per-glyph Unicode coverage fallback.
+fonttools>=4.40
+# Optional: bundled DejaVu Sans font fallback when system fonts are sparse.
+matplotlib>=3.7
